@@ -7,6 +7,13 @@
 
 A menu bar app on the Mac shows a QR code; the phone scans it and opens a page in its browser. No app on the phone, no cable, no account, and nothing goes over the internet.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.png">
+    <img src=".github/readme/hero.png" width="760" alt="The skiff popover on a Mac, with a connected iPhone and recent files, next to the skiff page on a phone, where files can be chosen and a PDF from the Mac can be saved.">
+  </picture>
+</p>
+
 ```
 Phone browser ─▶ Wi-Fi or hotspot (local only) ─▶ skiff on the Mac ─▶ ~/Downloads
 ```
