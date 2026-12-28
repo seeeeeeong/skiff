@@ -56,6 +56,10 @@ macOS 13+ on Apple Silicon. Both devices must be on the same network, and the Ma
 
 **Why a bookmark, not a web app?** On iOS a Home Screen web app keeps its own cookies apart from Safari, so the Mac would see a new device each time.
 
+## Also by the author
+
+[Tender](https://github.com/seeeeeeong/tender) uses an Android phone as a second display for a Mac, and [Tetherless](https://github.com/seeeeeeong/tetherless) lets a computer on an Android phone's hotspot use the phone's own data.
+
 ## License
 
 [MIT](LICENSE). The wordmark font is cut from Nunito and keeps its [SIL Open Font License](apps/web/src/assets/fonts/OFL.txt). Build instructions and code layout are in [AGENTS.md](AGENTS.md).
